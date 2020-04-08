@@ -1,1 +1,1 @@
-özlerini yumuyor.## ## # 
+Gözlerini yumuyor.## ## # 
